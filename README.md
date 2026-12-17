@@ -10,7 +10,7 @@
 
 
 ## 🌐 Socials:
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/jwdjk392) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jeongwan.bae@outlook.com) 
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/jwdjk392) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jeongwan.bae@outlook.com) [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-black?logo=buymeacoffee)](https://buymeacoffee.com/jwdjk392)]
 ### Contacts
 #### Email
 * [jeongwan.bae@outlook.com](mailto:jeongwan.bae@outlook.com) - This is my primary email.
